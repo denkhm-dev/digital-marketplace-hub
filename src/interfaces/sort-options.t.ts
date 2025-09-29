@@ -1,0 +1,1 @@
+export type FilterOrder = 'price-low-high' | 'price-high-low' | 'title-a-z' | 'title-z-a' | 'newest-first' | 'oldest-first'
