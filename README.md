@@ -1,6 +1,6 @@
 # 🛍️ Digital Marketplace Hub
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge)](https://product-list-test-app.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge)](https://digital-marketplace-hub.vercel.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-15.5.4-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![Sanity](https://img.shields.io/badge/Sanity-4.10.1-orange?style=flat-square&logo=sanity)](https://sanity.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
@@ -58,8 +58,8 @@ Before you begin, ensure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd product-list-test-app
+git clone https://github.com/denkhm-dev/digital-marketplace-hub.git
+cd digital-marketplace-hub
 ```
 
 ### 2. Install Dependencies
@@ -284,6 +284,8 @@ This creates an optimized production build in the `.next` folder.
    - `NEXT_PUBLIC_SANITY_API_VERSION`
    - `SANITY_API_TOKEN` (for write operations)
 4. Deploy!
+
+**Live Demo**: [https://digital-marketplace-hub.vercel.app/](https://digital-marketplace-hub.vercel.app/)
 
 ### Deploy to Other Platforms
 
